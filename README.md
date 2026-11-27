@@ -1,5 +1,7 @@
 # CarpoolCost Share — Backend (Node.js + Express + MongoDB)
 
+**Live API:** https://carpoolcost-share.onrender.com/api/health (Render free tier: the first request after ~15 idle minutes takes up to a minute while it wakes up)
+
 REST API for **recurring commute coordination**. Commuters on similar routes post recurring ride offers, request seats, record the trips that actually happened, and split the cost fairly using distance and an agreed contribution rule.
 
 ## Features
@@ -64,7 +66,7 @@ The collections and indexes are created automatically on start. There is no sepa
 Run these in **Git Bash** on Windows (it ships with Git), or any macOS/Linux terminal. Windows `cmd` handles quotes differently. First copy the ids that `npm run seed` printed:
 
 ```bash
-API=http://localhost:5000/api
+API=http://localhost:5000/api      # or the live server: API=https://carpoolcost-share.onrender.com/api
 ASHA=<ASHA_ID>; RAVI=<RAVI_ID>; MEERA=<MEERA_ID>; KARAN=<KARAN_ID>
 OFFER=<WEEKDAY_OFFER_ID>; WEEKEND=<WEEKEND_OFFER_ID>; TRIP=<TRIP_ID>
 ```

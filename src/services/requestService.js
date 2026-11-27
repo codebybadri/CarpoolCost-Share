@@ -76,7 +76,7 @@ async function updateStatus(id, body) {
   const request = await SeatRequest.findById(id);
   if (!request) throw new HttpError(404, 'Seat request not found');
   if (!TRANSITIONS[request.status].includes(next)) {
-    throw new HttpError(409, `Cannot change a ${request.status} request to ${next}`);
+    throw new HttpError(409, `Cannot change a request from ${request.status} to ${next}`);
   }
 
   if (next === 'accepted' && !(await takeSeat(request.offer))) {
